@@ -1,0 +1,46 @@
+:root {
+  /* Typography */
+  --font-serif: "Noto Serif TC", "Songti TC", "PMingLiU", Georgia, serif;
+  --font-sans: "Noto Sans TC", "PingFang HK", "Microsoft JhengHei", system-ui, sans-serif;
+  --font-display-en: "Cormorant Garamond", Georgia, serif;
+
+  /* Dark Surfaces */
+  --color-ink: #191712;
+  --color-ink-hero: #17130E;
+  --color-ink-mid: #252019;
+
+  /* Light Surfaces */
+  --color-paper: #F7F1E5;
+  --color-surface: #FCF9F2;
+  --color-parchment: #EFE6D6;
+  --color-notice: #EAD9B6;
+
+  /* Text */
+  --color-text: #261E15;
+  --color-text-secondary: #5C4F40;
+  --color-text-muted: #6E5F4E;
+  --color-on-dark: #F6EDDA;
+  --color-on-dark-muted: #D5C5AA;
+
+  /* Brand & Semantic Accents */
+  --color-gold: #EBC783;
+  --color-gold-hover: #F4D79E;
+  --color-gold-ink: #231B11;
+  --color-amber: #B86B27;
+  --color-amber-text: #8A4B14;
+  --color-seal: #9E3A2B;
+  --color-seal-hover: #812C1F;
+  --color-seal-tint: rgba(158, 58, 43, 0.08);
+  --color-jade: #2F5D46;
+  --color-jade-tint: rgba(47, 93, 70, 0.09);
+
+  /* Hairlines & Borders */
+  --color-line: #D4C5AE;
+  --color-line-dark: #43392C;
+  --color-input-border: #8B7D6B;
+
+  /* Radii & Layout */
+  --radius-sharp: 2px;
+  --container-max: 74rem;
+  --header-offset: 6.25rem;
+}
